@@ -29,22 +29,22 @@
 # in the templates via {{ site.myvariable }}.
 
 # basic settings
-title: "Luique - CV Resume & Personal Portfolio Jekyll Theme"
-email: "your-email@example.com"
-description: "Jekyll Resume / CV / vCard / Portfolio and Personal Portfolio by bslthemes"
-author: "Luique"
+title: "이재빈 - 사이버보안 포트폴리오"
+email: "jaebin0328@daum.net"
+description: "사이버보안과 이재빈의 개인 포트폴리오 사이트입니다."
+author: "이재빈"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://leejaebin0328.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 date_format: "%Y-%m-%d"
 
 # paginations & permalinks
-paginate: 6
+paginate: 9
 paginate_path: "/blog/page:num/"
 permalink: pretty
 
 # disqus comments
 disqus_comments: "yes" # yes - show disqus comments, no - hide disqus comments
-disqus_shortname: "glitche-jekyll-theme" # read more here https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-
+disqus_shortname: "" # read more here https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-
 
 # formsubmit.io
 formspree_endpoint: "https://formspree.io/f/your_endpoint" # sign up on https://formspree.io/ and create your form endpoint

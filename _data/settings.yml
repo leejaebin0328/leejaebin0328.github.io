@@ -4,7 +4,7 @@
 
 ### Main Settings
 settings:
-  skin: "light" # select initial skin option: "light" or "dark"
+  skin: "dark" # select initial skin option: "light" or "dark"
 
 ### Preloader
 preloader:
@@ -15,22 +15,26 @@ preloader:
 ### Header
 header:
   logo:
-    image: "assets/img/logo2.png"
-    alt: "Zoé Miller"
+    image: "assets/img/logo.png"
+    alt: "이재빈"
+
+footer:
+  developer: "개발 - <strong>이재빈</strong>"
+  copyright: "<strong>이재빈 포트폴리오</strong>. All rights reserved"
 
 ### Social
 social:
-  - title: "Twitter"
-    icon: "fab fa-twitter"
-    url: "http://twitter.com"
+  - title: "GitHub"
+    icon: "fab fa-github"
+    url: "https://github.com/leejaebin0328"
 
-  - title: "Dribbble"
-    icon: "fab fa-dribbble"
-    url: "http://dribbble.com"
+  - title: "LinkedIn"
+    icon: "fab fa-linkedin"
+    url: "https://linkedin.com/in/leejaebin0328"
 
-  - title: "Behance"
-    icon: "fab fa-behance"
-    url: "http://behance.com"
+  - title: "Instagram"
+    icon: "fab fa-instagram"
+    url: "https://instagram.com/jj._.03.28"
 
 ### Footer
 footer:
